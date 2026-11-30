@@ -1,14 +1,14 @@
 {
-  "generated": "2026-11-29",
-  "scanned": 2964,
+  "generated": "2026-11-30",
+  "scanned": 2967,
   "qualified": 85,
   "shown": 60,
   "counts": {
     "total": 60,
     "hyper": 15,
-    "high": 5,
+    "high": 4,
     "moderate": 15,
-    "low": 25
+    "low": 26
   },
   "protocols": [
     {
@@ -17,9 +17,9 @@
       "symbol": "MASK",
       "category": "Privacy",
       "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 146.1,
-      "annualized_revenue": 9214364,
-      "mcap": 6306993
+      "earnings_yield_pct": 159.92,
+      "annualized_revenue": 8771996,
+      "mcap": 5485154
     },
     {
       "rank": 2,
@@ -27,9 +27,9 @@
       "symbol": "GP",
       "category": "Launchpad",
       "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 125.18,
-      "annualized_revenue": 9998871,
-      "mcap": 7987434
+      "earnings_yield_pct": 126.83,
+      "annualized_revenue": 9824316,
+      "mcap": 7746289
     },
     {
       "rank": 3,
@@ -37,9 +37,9 @@
       "symbol": "ORE",
       "category": "Gamified Mining",
       "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 106.03,
-      "annualized_revenue": 41984186,
-      "mcap": 39596900
+      "earnings_yield_pct": 105.38,
+      "annualized_revenue": 41197866,
+      "mcap": 39093498
     },
     {
       "rank": 4,
@@ -47,9 +47,9 @@
       "symbol": "CARDS",
       "category": "Physical TCG",
       "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 64.25,
-      "annualized_revenue": 92780567,
-      "mcap": 144412007
+      "earnings_yield_pct": 58.73,
+      "annualized_revenue": 83285907,
+      "mcap": 141804689
     },
     {
       "rank": 5,
@@ -57,9 +57,9 @@
       "symbol": "INV",
       "category": "CDP",
       "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 52.85,
-      "annualized_revenue": 2819138,
-      "mcap": 5334177
+      "earnings_yield_pct": 53.05,
+      "annualized_revenue": 2764620,
+      "mcap": 5210930
     },
     {
       "rank": 6,
@@ -67,9 +67,9 @@
       "symbol": "STONK",
       "category": "Launchpad",
       "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 49.31,
-      "annualized_revenue": 12361127,
-      "mcap": 25068615
+      "earnings_yield_pct": 50.13,
+      "annualized_revenue": 11782504,
+      "mcap": 23503663
     },
     {
       "rank": 7,
@@ -77,39 +77,39 @@
       "symbol": "DOLO",
       "category": "Lending",
       "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 44.25,
-      "annualized_revenue": 4048300,
-      "mcap": 9148033
+      "earnings_yield_pct": 45.35,
+      "annualized_revenue": 4120680,
+      "mcap": 9086248
     },
     {
       "rank": 8,
-      "name": "CoWSwap",
-      "symbol": "COW",
-      "category": "DEX Aggregator",
-      "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 40.79,
-      "annualized_revenue": 22117954,
-      "mcap": 54224956
-    },
-    {
-      "rank": 9,
       "name": "THORSwap",
       "symbol": "THOR",
       "category": "DEX Aggregator",
       "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 40.34,
-      "annualized_revenue": 4265828,
-      "mcap": 10573470
+      "earnings_yield_pct": 39.82,
+      "annualized_revenue": 4207903,
+      "mcap": 10567507
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Veranta",
       "symbol": "AVNT",
       "category": "Derivatives",
       "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 40.18,
-      "annualized_revenue": 9356909,
-      "mcap": 23289291
+      "earnings_yield_pct": 39.31,
+      "annualized_revenue": 9439886,
+      "mcap": 24013162
+    },
+    {
+      "rank": 10,
+      "name": "CoWSwap",
+      "symbol": "COW",
+      "category": "DEX Aggregator",
+      "tier": "HYPERLIQUID-GRADE",
+      "earnings_yield_pct": 39.21,
+      "annualized_revenue": 21395035,
+      "mcap": 54569654
     },
     {
       "rank": 11,
@@ -117,79 +117,79 @@
       "symbol": "FCS",
       "category": "CDP",
       "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 37.47,
-      "annualized_revenue": 3366371,
-      "mcap": 8984113
+      "earnings_yield_pct": 37.92,
+      "annualized_revenue": 3368622,
+      "mcap": 8883640
     },
     {
       "rank": 12,
-      "name": "Gains Network",
-      "symbol": "GNS",
-      "category": "Derivatives",
-      "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 30.25,
-      "annualized_revenue": 1875358,
-      "mcap": 6200257
-    },
-    {
-      "rank": 13,
-      "name": "Overtime",
-      "symbol": "OVER",
-      "category": "Prediction Market",
-      "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 27.13,
-      "annualized_revenue": 2561947,
-      "mcap": 9444147
-    },
-    {
-      "rank": 14,
-      "name": "Usual USD0",
-      "symbol": "USUAL",
-      "category": "RWA",
-      "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 23.52,
-      "annualized_revenue": 5431237,
-      "mcap": 23096795
-    },
-    {
-      "rank": 15,
       "name": "World Liberty Financial",
       "symbol": "WLFI",
       "category": "Lending",
       "tier": "HYPERLIQUID-GRADE",
-      "earnings_yield_pct": 21.9,
-      "annualized_revenue": 112912616,
-      "mcap": 515574526
+      "earnings_yield_pct": 27.31,
+      "annualized_revenue": 111564671,
+      "mcap": 408519028
+    },
+    {
+      "rank": 13,
+      "name": "Gains Network",
+      "symbol": "GNS",
+      "category": "Derivatives",
+      "tier": "HYPERLIQUID-GRADE",
+      "earnings_yield_pct": 26.62,
+      "annualized_revenue": 1842204,
+      "mcap": 6921396
+    },
+    {
+      "rank": 14,
+      "name": "Overtime",
+      "symbol": "OVER",
+      "category": "Prediction Market",
+      "tier": "HYPERLIQUID-GRADE",
+      "earnings_yield_pct": 25.2,
+      "annualized_revenue": 2390458,
+      "mcap": 9486743
+    },
+    {
+      "rank": 15,
+      "name": "Usual USD0",
+      "symbol": "USUAL",
+      "category": "RWA",
+      "tier": "HYPERLIQUID-GRADE",
+      "earnings_yield_pct": 23.37,
+      "annualized_revenue": 5317782,
+      "mcap": 22758085
     },
     {
       "rank": 16,
-      "name": "Lido",
-      "symbol": "LDO",
-      "category": "Liquid Staking",
-      "tier": "HIGH-YIELD",
-      "earnings_yield_pct": 17.74,
-      "annualized_revenue": 34425535,
-      "mcap": 194103600
-    },
-    {
-      "rank": 17,
       "name": "Strike Finance Perpetuals",
       "symbol": "STRIKE",
       "category": "Derivatives",
       "tier": "HIGH-YIELD",
-      "earnings_yield_pct": 14.72,
-      "annualized_revenue": 1206228,
-      "mcap": 8196501
+      "earnings_yield_pct": 16.07,
+      "annualized_revenue": 1230707,
+      "mcap": 7657437
+    },
+    {
+      "rank": 17,
+      "name": "Lido",
+      "symbol": "LDO",
+      "category": "Liquid Staking",
+      "tier": "HIGH-YIELD",
+      "earnings_yield_pct": 14.6,
+      "annualized_revenue": 27872714,
+      "mcap": 190942811
     },
     {
       "rank": 18,
-      "name": "Yield Basis",
-      "symbol": "YB",
-      "category": "Leveraged Farming",
+      "name": "THORChain DEX",
+      "symbol": "RUNE",
+      "category": "Dexs",
       "tier": "HIGH-YIELD",
-      "earnings_yield_pct": 12.35,
-      "annualized_revenue": 2345344,
-      "mcap": 18987910
+      "earnings_yield_pct": 11.63,
+      "annualized_revenue": 21537981,
+      "mcap": 185224279
     },
     {
       "rank": 19,
@@ -197,29 +197,29 @@
       "symbol": "TORN",
       "category": "Privacy",
       "tier": "HIGH-YIELD",
-      "earnings_yield_pct": 11.89,
-      "annualized_revenue": 2119032,
-      "mcap": 17817925
+      "earnings_yield_pct": 11.62,
+      "annualized_revenue": 2021905,
+      "mcap": 17401047
     },
     {
       "rank": 20,
-      "name": "THORChain DEX",
-      "symbol": "RUNE",
-      "category": "Dexs",
-      "tier": "HIGH-YIELD",
-      "earnings_yield_pct": 11.87,
-      "annualized_revenue": 22093487,
-      "mcap": 186139608
-    },
-    {
-      "rank": 21,
       "name": "Tree News",
       "symbol": "TREE",
       "category": "SoFi",
       "tier": "MODERATE",
-      "earnings_yield_pct": 9.47,
-      "annualized_revenue": 1649569,
-      "mcap": 17414124
+      "earnings_yield_pct": 8.63,
+      "annualized_revenue": 1470877,
+      "mcap": 17041393
+    },
+    {
+      "rank": 21,
+      "name": "SSV Network",
+      "symbol": "SSV",
+      "category": "Staking Pool",
+      "tier": "MODERATE",
+      "earnings_yield_pct": 8.28,
+      "annualized_revenue": 2747647,
+      "mcap": 33174439
     },
     {
       "rank": 22,
@@ -227,9 +227,9 @@
       "symbol": "AQUA",
       "category": "Dexs",
       "tier": "MODERATE",
-      "earnings_yield_pct": 8.22,
-      "annualized_revenue": 749990,
-      "mcap": 9118995
+      "earnings_yield_pct": 8.01,
+      "annualized_revenue": 714451,
+      "mcap": 8920904
     },
     {
       "rank": 23,
@@ -237,39 +237,39 @@
       "symbol": "GEOD",
       "category": "Oracle",
       "tier": "MODERATE",
-      "earnings_yield_pct": 7.93,
-      "annualized_revenue": 10647257,
-      "mcap": 134334531
+      "earnings_yield_pct": 7.12,
+      "annualized_revenue": 10331617,
+      "mcap": 145167619
     },
     {
       "rank": 24,
-      "name": "SSV Network",
-      "symbol": "SSV",
-      "category": "Staking Pool",
+      "name": "Bankr",
+      "symbol": "BNKR",
+      "category": "Interface",
       "tier": "MODERATE",
-      "earnings_yield_pct": 7.86,
-      "annualized_revenue": 2769085,
-      "mcap": 35233085
+      "earnings_yield_pct": 6.68,
+      "annualized_revenue": 1328685,
+      "mcap": 19892624
     },
     {
       "rank": 25,
-      "name": "Umia",
-      "symbol": "UMIA",
-      "category": "Launchpad",
-      "tier": "MODERATE",
-      "earnings_yield_pct": 6.95,
-      "annualized_revenue": 363445,
-      "mcap": 5226809
-    },
-    {
-      "rank": 26,
       "name": "deBridge",
       "symbol": "DBR",
       "category": "Bridge",
       "tier": "MODERATE",
-      "earnings_yield_pct": 6.72,
-      "annualized_revenue": 6182686,
-      "mcap": 92004160
+      "earnings_yield_pct": 6.54,
+      "annualized_revenue": 5904131,
+      "mcap": 90210218
+    },
+    {
+      "rank": 26,
+      "name": "Umia",
+      "symbol": "UMIA",
+      "category": "Launchpad",
+      "tier": "MODERATE",
+      "earnings_yield_pct": 6.39,
+      "annualized_revenue": 333887,
+      "mcap": 5222345
     },
     {
       "rank": 27,
@@ -277,9 +277,9 @@
       "symbol": "OPN",
       "category": "Prediction Market",
       "tier": "MODERATE",
-      "earnings_yield_pct": 6.45,
-      "annualized_revenue": 367555,
-      "mcap": 5698654
+      "earnings_yield_pct": 6.34,
+      "annualized_revenue": 369623,
+      "mcap": 5831139
     },
     {
       "rank": 28,
@@ -287,19 +287,19 @@
       "symbol": "EDGE",
       "category": "DEX Aggregator",
       "tier": "MODERATE",
-      "earnings_yield_pct": 6.38,
-      "annualized_revenue": 1246731,
-      "mcap": 19552375
+      "earnings_yield_pct": 6.29,
+      "annualized_revenue": 1221266,
+      "mcap": 19414923
     },
     {
       "rank": 29,
-      "name": "Bankr",
-      "symbol": "BNKR",
-      "category": "Interface",
+      "name": "Convex Finance",
+      "symbol": "CVX",
+      "category": "Yield",
       "tier": "MODERATE",
-      "earnings_yield_pct": 6.05,
-      "annualized_revenue": 1271380,
-      "mcap": 21028970
+      "earnings_yield_pct": 5.81,
+      "annualized_revenue": 5866365,
+      "mcap": 100976801
     },
     {
       "rank": 30,
@@ -307,309 +307,309 @@
       "symbol": "ATH",
       "category": "Developer Tools",
       "tier": "MODERATE",
-      "earnings_yield_pct": 5.94,
-      "annualized_revenue": 4216285,
-      "mcap": 70921858
+      "earnings_yield_pct": 5.75,
+      "annualized_revenue": 4238052,
+      "mcap": 73727920
     },
     {
       "rank": 31,
-      "name": "Convex Finance",
-      "symbol": "CVX",
-      "category": "Yield",
-      "tier": "MODERATE",
-      "earnings_yield_pct": 5.68,
-      "annualized_revenue": 5851035,
-      "mcap": 103041081
-    },
-    {
-      "rank": 32,
-      "name": "MorpheusAI",
-      "symbol": "MOR",
-      "category": "AI Agents",
-      "tier": "MODERATE",
-      "earnings_yield_pct": 5.59,
-      "annualized_revenue": 328378,
-      "mcap": 5876141
-    },
-    {
-      "rank": 33,
-      "name": "Ekubo",
-      "symbol": "EKUBO",
-      "category": "Dexs",
-      "tier": "MODERATE",
-      "earnings_yield_pct": 5.42,
-      "annualized_revenue": 433439,
-      "mcap": 7998572
-    },
-    {
-      "rank": 34,
       "name": "Metaplex",
       "symbol": "MPLX",
       "category": "Launchpad",
       "tier": "MODERATE",
-      "earnings_yield_pct": 5.41,
-      "annualized_revenue": 1427126,
-      "mcap": 26378770
+      "earnings_yield_pct": 5.74,
+      "annualized_revenue": 1404739,
+      "mcap": 24468738
     },
     {
-      "rank": 35,
+      "rank": 32,
       "name": "Railgun",
       "symbol": "RAIL",
       "category": "Privacy",
       "tier": "MODERATE",
-      "earnings_yield_pct": 5.35,
-      "annualized_revenue": 4704789,
-      "mcap": 87858138
+      "earnings_yield_pct": 5.4,
+      "annualized_revenue": 4671246,
+      "mcap": 86480587
     },
     {
-      "rank": 36,
+      "rank": 33,
       "name": "KAIO",
       "symbol": "KAIO",
       "category": "RWA",
-      "tier": "LOW",
-      "earnings_yield_pct": 4.89,
-      "annualized_revenue": 530284,
-      "mcap": 10842483
+      "tier": "MODERATE",
+      "earnings_yield_pct": 5.08,
+      "annualized_revenue": 553279,
+      "mcap": 10881274
     },
     {
-      "rank": 37,
+      "rank": 34,
+      "name": "Yield Basis",
+      "symbol": "YB",
+      "category": "Leveraged Farming",
+      "tier": "MODERATE",
+      "earnings_yield_pct": 5.07,
+      "annualized_revenue": 977762,
+      "mcap": 19302169
+    },
+    {
+      "rank": 35,
       "name": "Benqi Lending",
       "symbol": "QI",
       "category": "Lending",
       "tier": "LOW",
-      "earnings_yield_pct": 4.33,
-      "annualized_revenue": 459827,
-      "mcap": 10620768
+      "earnings_yield_pct": 4.2,
+      "annualized_revenue": 444996,
+      "mcap": 10590565
     },
     {
-      "rank": 38,
-      "name": "The Index",
-      "symbol": "INDEX",
-      "category": "Indexes",
+      "rank": 36,
+      "name": "MorpheusAI",
+      "symbol": "MOR",
+      "category": "AI Agents",
       "tier": "LOW",
-      "earnings_yield_pct": 4.22,
-      "annualized_revenue": 217358,
-      "mcap": 5154669
+      "earnings_yield_pct": 4.18,
+      "annualized_revenue": 242433,
+      "mcap": 5799142
     },
     {
-      "rank": 39,
+      "rank": 37,
       "name": "Orbio",
       "symbol": "ORBIO",
       "category": "AI Agents",
       "tier": "LOW",
-      "earnings_yield_pct": 4.11,
-      "annualized_revenue": 644359,
-      "mcap": 15695311
+      "earnings_yield_pct": 4.14,
+      "annualized_revenue": 609964,
+      "mcap": 14738326
     },
     {
-      "rank": 40,
+      "rank": 38,
       "name": "Stader",
       "symbol": "SD",
       "category": "Liquid Staking",
       "tier": "LOW",
-      "earnings_yield_pct": 3.64,
-      "annualized_revenue": 211408,
-      "mcap": 5801506
+      "earnings_yield_pct": 3.33,
+      "annualized_revenue": 192319,
+      "mcap": 5782487
     },
     {
-      "rank": 41,
+      "rank": 39,
       "name": "Hyperlane",
       "symbol": "HYPER",
       "category": "Cross Chain Bridge",
       "tier": "LOW",
-      "earnings_yield_pct": 3.24,
-      "annualized_revenue": 415601,
-      "mcap": 12812587
+      "earnings_yield_pct": 2.86,
+      "annualized_revenue": 372738,
+      "mcap": 13051930
     },
     {
-      "rank": 42,
+      "rank": 40,
       "name": "Osmosis DEX",
       "symbol": "OSMO",
       "category": "Dexs",
       "tier": "LOW",
-      "earnings_yield_pct": 2.87,
-      "annualized_revenue": 555019,
-      "mcap": 19367880
+      "earnings_yield_pct": 2.84,
+      "annualized_revenue": 537949,
+      "mcap": 18973872
     },
     {
-      "rank": 43,
+      "rank": 41,
       "name": "STON.fi",
       "symbol": "STON",
       "category": "Dexs",
       "tier": "LOW",
-      "earnings_yield_pct": 2.64,
-      "annualized_revenue": 739831,
-      "mcap": 28026256
+      "earnings_yield_pct": 2.7,
+      "annualized_revenue": 739454,
+      "mcap": 27369766
     },
     {
-      "rank": 44,
+      "rank": 42,
       "name": "Safe",
       "symbol": "SAFE",
       "category": "Services",
       "tier": "LOW",
-      "earnings_yield_pct": 2.38,
+      "earnings_yield_pct": 2.44,
       "annualized_revenue": 1499201,
-      "mcap": 62872481
+      "mcap": 61421981
     },
     {
-      "rank": 45,
+      "rank": 43,
       "name": "ENS",
       "symbol": "ENS",
       "category": "Domains",
       "tier": "LOW",
-      "earnings_yield_pct": 2.27,
-      "annualized_revenue": 3223303,
-      "mcap": 141867276
+      "earnings_yield_pct": 2.32,
+      "annualized_revenue": 3270996,
+      "mcap": 140818920
     },
     {
-      "rank": 46,
-      "name": "USD AI",
-      "symbol": "CHIP",
-      "category": "RWA",
+      "rank": 44,
+      "name": "Ekubo",
+      "symbol": "EKUBO",
+      "category": "Dexs",
       "tier": "LOW",
-      "earnings_yield_pct": 2.21,
-      "annualized_revenue": 1202918,
-      "mcap": 54433245
+      "earnings_yield_pct": 2.1,
+      "annualized_revenue": 165930,
+      "mcap": 7912483
     },
     {
-      "rank": 47,
-      "name": "Jupiter Aggregator",
-      "symbol": "JUP",
-      "category": "DEX Aggregator",
-      "tier": "LOW",
-      "earnings_yield_pct": 1.98,
-      "annualized_revenue": 15963482,
-      "mcap": 805756043
-    },
-    {
-      "rank": 48,
+      "rank": 45,
       "name": "Hegic",
       "symbol": "HEGIC",
       "category": "Options",
       "tier": "LOW",
-      "earnings_yield_pct": 1.82,
-      "annualized_revenue": 200113,
-      "mcap": 11023532
+      "earnings_yield_pct": 1.89,
+      "annualized_revenue": 204214,
+      "mcap": 10790817
     },
     {
-      "rank": 49,
+      "rank": 46,
+      "name": "Jupiter Aggregator",
+      "symbol": "JUP",
+      "category": "DEX Aggregator",
+      "tier": "LOW",
+      "earnings_yield_pct": 1.88,
+      "annualized_revenue": 15084173,
+      "mcap": 803404240
+    },
+    {
+      "rank": 47,
       "name": "Concrete",
       "symbol": "CT",
       "category": "Onchain Capital Allocator",
       "tier": "LOW",
-      "earnings_yield_pct": 1.75,
-      "annualized_revenue": 446725,
-      "mcap": 25538764
+      "earnings_yield_pct": 1.76,
+      "annualized_revenue": 438196,
+      "mcap": 24907033
     },
     {
-      "rank": 50,
+      "rank": 48,
       "name": "World Mobile Token",
       "symbol": "WMT",
       "category": "Services",
       "tier": "LOW",
-      "earnings_yield_pct": 1.61,
-      "annualized_revenue": 213598,
-      "mcap": 13255717
+      "earnings_yield_pct": 1.66,
+      "annualized_revenue": 218684,
+      "mcap": 13143936
     },
     {
-      "rank": 51,
+      "rank": 49,
+      "name": "HumidiFi",
+      "symbol": "WET",
+      "category": "Dexs",
+      "tier": "LOW",
+      "earnings_yield_pct": 1.62,
+      "annualized_revenue": 135572,
+      "mcap": 8391661
+    },
+    {
+      "rank": 50,
       "name": "Renzo",
       "symbol": "REZ",
       "category": "Liquid Restaking",
       "tier": "LOW",
-      "earnings_yield_pct": 1.56,
-      "annualized_revenue": 346217,
-      "mcap": 22239421
+      "earnings_yield_pct": 1.33,
+      "annualized_revenue": 345718,
+      "mcap": 26007938
     },
     {
-      "rank": 52,
+      "rank": 51,
       "name": "Maya Protocol",
       "symbol": "CACAO",
       "category": "Cross Chain Bridge",
       "tier": "LOW",
-      "earnings_yield_pct": 1.49,
-      "annualized_revenue": 180569,
+      "earnings_yield_pct": 1.31,
+      "annualized_revenue": 158510,
       "mcap": 12091792
     },
     {
-      "rank": 53,
-      "name": "Banana Gun",
-      "symbol": "BANANA",
-      "category": "Telegram Bot",
-      "tier": "LOW",
-      "earnings_yield_pct": 1.23,
-      "annualized_revenue": 121606,
-      "mcap": 9883459
-    },
-    {
-      "rank": 54,
-      "name": "stUSDT",
-      "symbol": "STUSDT",
-      "category": "RWA",
-      "tier": "LOW",
-      "earnings_yield_pct": 1.13,
-      "annualized_revenue": 109975,
-      "mcap": 9707097
-    },
-    {
-      "rank": 55,
-      "name": "Re",
-      "symbol": "RE",
-      "category": "RWA",
-      "tier": "LOW",
-      "earnings_yield_pct": 1.13,
-      "annualized_revenue": 361655,
-      "mcap": 31874111
-    },
-    {
-      "rank": 56,
+      "rank": 52,
       "name": "Venice",
       "symbol": "VVV",
       "category": "Farm",
       "tier": "LOW",
-      "earnings_yield_pct": 1.12,
-      "annualized_revenue": 14273568,
-      "mcap": 1273714363
+      "earnings_yield_pct": 1.24,
+      "annualized_revenue": 14315799,
+      "mcap": 1150415816
     },
     {
-      "rank": 57,
+      "rank": 53,
+      "name": "Rocket Pool",
+      "symbol": "RPL",
+      "category": "Liquid Staking",
+      "tier": "LOW",
+      "earnings_yield_pct": 1.21,
+      "annualized_revenue": 347678,
+      "mcap": 28776283
+    },
+    {
+      "rank": 54,
+      "name": "Banana Gun",
+      "symbol": "BANANA",
+      "category": "Telegram Bot",
+      "tier": "LOW",
+      "earnings_yield_pct": 1.18,
+      "annualized_revenue": 119270,
+      "mcap": 10091797
+    },
+    {
+      "rank": 55,
+      "name": "stUSDT",
+      "symbol": "STUSDT",
+      "category": "RWA",
+      "tier": "LOW",
+      "earnings_yield_pct": 1.12,
+      "annualized_revenue": 109014,
+      "mcap": 9707097
+    },
+    {
+      "rank": 56,
       "name": "PinkSale",
       "symbol": "PINKSALE",
       "category": "Launchpad",
       "tier": "LOW",
-      "earnings_yield_pct": 1.08,
-      "annualized_revenue": 153168,
-      "mcap": 14129440
+      "earnings_yield_pct": 1.05,
+      "annualized_revenue": 148946,
+      "mcap": 14161423
+    },
+    {
+      "rank": 57,
+      "name": "Re",
+      "symbol": "RE",
+      "category": "RWA",
+      "tier": "LOW",
+      "earnings_yield_pct": 1.02,
+      "annualized_revenue": 359575,
+      "mcap": 35264416
     },
     {
       "rank": 58,
+      "name": "USD AI",
+      "symbol": "CHIP",
+      "category": "RWA",
+      "tier": "LOW",
+      "earnings_yield_pct": 0.96,
+      "annualized_revenue": 542913,
+      "mcap": 56316663
+    },
+    {
+      "rank": 59,
       "name": "Axie Infinity",
       "symbol": "AXS",
       "category": "Gaming",
       "tier": "LOW",
-      "earnings_yield_pct": 0.94,
-      "annualized_revenue": 1020978,
-      "mcap": 108414319
+      "earnings_yield_pct": 0.93,
+      "annualized_revenue": 1023156,
+      "mcap": 110428127
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "OpenLedger",
       "symbol": "OPEN",
       "category": "Decentralized AI",
       "tier": "LOW",
-      "earnings_yield_pct": 0.84,
-      "annualized_revenue": 220703,
-      "mcap": 26155353
-    },
-    {
-      "rank": 60,
-      "name": "Olympus DAO",
-      "symbol": "OHM",
-      "category": "Reserve Currency",
-      "tier": "LOW",
       "earnings_yield_pct": 0.81,
-      "annualized_revenue": 1677735,
-      "mcap": 207009948
+      "annualized_revenue": 210739,
+      "mcap": 26050286
     }
   ]
 }
