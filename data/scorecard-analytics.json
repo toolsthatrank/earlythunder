@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T17:04:54.136Z",
+  "generated_at": "2026-11-30T16:53:11.881Z",
   "source_updated_at": "2026-09-18T14:30:00Z",
   "citation_links": {
-    "checked_at": "2026-11-23T15:57:18.137Z",
-    "dead_count": 56
+    "checked_at": "2026-11-30T16:53:11.733Z",
+    "dead_count": 50
   },
   "market_data": {
     "source": "CoinGecko",
@@ -13960,7 +13960,7 @@
           "claim": "$435M is gross revenue (SFF self-reported Dec 2025). Net after SSR payouts = $246M. Not audited",
           "source": "GlobalFintechSeries (SFF PR)",
           "url": "https://globalfintechseries.com/finance/sky-system-is-generating-435m-in-annualized-protocol-revenue-and-168m-in-annualized-protocol-profits/",
-          "link_ok": true
+          "link_ok": false
         },
         {
           "claim": "$611.5M forecast is SFF's OWN projection. Requires USDS doubling to $20.6B. Current $8.44B (DeFiLlama)",
@@ -16194,7 +16194,7 @@
           "claim": "CME AVAX futures launched May 4-5, 2026; 24/7 trading from May 29",
           "source": "CME Group",
           "url": "https://www.cmegroup.com/media-room/press-releases/2026/5/06/cme_group_announcesfirsttradesofnewavalancheandsuicryptocurrency.html",
-          "link_ok": false
+          "link_ok": true
         },
         {
           "claim": "100% of tx fees (base+priority) burned; validators paid only from staking emissions",
@@ -17913,7 +17913,7 @@
           "claim": "Banana Gun generated ~$30M in protocol revenue in 2024 via 1% fee on all Telegram bot trades with buyback",
           "source": "Dune Analytics",
           "url": "https://dune.com/beetle/banana-gun",
-          "link_ok": false
+          "link_ok": true
         },
         {
           "claim": "BANANA nearly fully circulating (92%+) reducing open risk, with daily buybacks from fee revenue",
@@ -22391,7 +22391,7 @@
           "claim": "AI GPU compute demand driving DePIN narrative across crypto markets",
           "source": "Messari",
           "url": "https://messari.io/report/depin",
-          "link_ok": false
+          "link_ok": true
         },
         {
           "claim": "Render Network processes over 1M rendering jobs monthly",
@@ -24958,7 +24958,7 @@
           "claim": "POL circulating supply 38% of total as migration from MATIC continues",
           "source": "Messari",
           "url": "https://messari.io/asset/polygon-system-token",
-          "link_ok": false
+          "link_ok": true
         }
       ],
       "neighbours": [
@@ -42072,7 +42072,7 @@
           "claim": "Decentralized GPU compute sector growing with AI demand but io.net competes with Akash, Render, and AWS/Azure",
           "source": "Messari",
           "url": "https://messari.io/report/decentralized-compute",
-          "link_ok": false
+          "link_ok": true
         }
       ],
       "neighbours": [
@@ -59490,7 +59490,7 @@
           "claim": "Sei circulating supply only 31% with large releases through 2027",
           "source": "Messari",
           "url": "https://messari.io/asset/sei",
-          "link_ok": false
+          "link_ok": true
         },
         {
           "claim": "Sei TVL approximately $128M as of May 2026",
@@ -80314,7 +80314,7 @@
           "claim": "WLD circulating supply is only ~17% of total with massive team/foundation releases through 2028",
           "source": "CoinGecko",
           "url": "https://www.coingecko.com/en/coins/worldcoin-org",
-          "link_ok": false
+          "link_ok": true
         },
         {
           "claim": "EU regulators and South Korea suspended Worldcoin data collection over GDPR biometric data concerns",
