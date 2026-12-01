@@ -1,7 +1,7 @@
 {
   "meta": {
-    "scanned_at": "2026-11-23T23:13:22.988398+00:00",
-    "total_candidates": 40,
+    "scanned_at": "2026-12-01T00:49:01.299269+00:00",
+    "total_candidates": 42,
     "sources": [
       "coingecko_trending",
       "defillama_protocols"
@@ -10,30 +10,108 @@
   },
   "candidates": [
     {
+      "name": "Pudgy Penguins",
+      "ticker": "PENGU",
+      "category": "Trending (auto-detected)",
+      "source": "coingecko_trending",
+      "initial_signals": {
+        "narrative": 60,
+        "market_cap_rank": 125
+      },
+      "reason_flagged": "Trending on CoinGecko (rank #125)",
+      "slug_candidate": "pudgy-penguins",
+      "scanned_at": "2026-12-01T00:49:00.889154+00:00"
+    },
+    {
+      "name": "PumpChan",
+      "ticker": "PUMPCHAN",
+      "category": "Trending (auto-detected)",
+      "source": "coingecko_trending",
+      "initial_signals": {
+        "narrative": 50,
+        "market_cap_rank": 704
+      },
+      "reason_flagged": "Trending on CoinGecko (rank #704)",
+      "slug_candidate": "pumpchan",
+      "scanned_at": "2026-12-01T00:49:00.889195+00:00"
+    },
+    {
+      "name": "World Liberty Financial",
+      "ticker": "WLFI",
+      "category": "Trending (auto-detected)",
+      "source": "coingecko_trending",
+      "initial_signals": {
+        "narrative": 60,
+        "market_cap_rank": 107
+      },
+      "reason_flagged": "Trending on CoinGecko (rank #107)",
+      "slug_candidate": "world-liberty-financial",
+      "scanned_at": "2026-12-01T00:49:00.889205+00:00"
+    },
+    {
+      "name": "EVAA Protocol",
+      "ticker": "EVAA",
+      "category": "Trending (auto-detected)",
+      "source": "coingecko_trending",
+      "initial_signals": {
+        "narrative": 50,
+        "market_cap_rank": 233
+      },
+      "reason_flagged": "Trending on CoinGecko (rank #233)",
+      "slug_candidate": "evaa-protocol",
+      "scanned_at": "2026-12-01T00:49:00.889212+00:00"
+    },
+    {
       "name": "Derive",
       "ticker": "DRV",
       "category": "Trending (auto-detected)",
       "source": "coingecko_trending",
       "initial_signals": {
         "narrative": 60,
-        "market_cap_rank": 113
+        "market_cap_rank": 103
       },
-      "reason_flagged": "Trending on CoinGecko (rank #113)",
+      "reason_flagged": "Trending on CoinGecko (rank #103)",
       "slug_candidate": "derive",
-      "scanned_at": "2026-11-23T23:13:22.707877+00:00"
+      "scanned_at": "2026-12-01T00:49:00.889218+00:00"
     },
     {
-      "name": "Cosmos Hub",
-      "ticker": "ATOM",
+      "name": "Extended",
+      "ticker": "XTEN",
       "category": "Trending (auto-detected)",
       "source": "coingecko_trending",
       "initial_signals": {
-        "narrative": 60,
-        "market_cap_rank": 85
+        "narrative": 50,
+        "market_cap_rank": 422
       },
-      "reason_flagged": "Trending on CoinGecko (rank #85)",
-      "slug_candidate": "cosmos-hub",
-      "scanned_at": "2026-11-23T23:13:22.707922+00:00"
+      "reason_flagged": "Trending on CoinGecko (rank #422)",
+      "slug_candidate": "extended",
+      "scanned_at": "2026-12-01T00:49:00.889223+00:00"
+    },
+    {
+      "name": "Tacit Token",
+      "ticker": "TAC",
+      "category": "Trending (auto-detected)",
+      "source": "coingecko_trending",
+      "initial_signals": {
+        "narrative": 50,
+        "market_cap_rank": 679
+      },
+      "reason_flagged": "Trending on CoinGecko (rank #679)",
+      "slug_candidate": "tacit-token",
+      "scanned_at": "2026-12-01T00:49:00.889228+00:00"
+    },
+    {
+      "name": "Montra",
+      "ticker": "MONTRA",
+      "category": "Trending (auto-detected)",
+      "source": "coingecko_trending",
+      "initial_signals": {
+        "narrative": 50,
+        "market_cap_rank": 579
+      },
+      "reason_flagged": "Trending on CoinGecko (rank #579)",
+      "slug_candidate": "montra",
+      "scanned_at": "2026-12-01T00:49:00.889233+00:00"
     },
     {
       "name": "Pearl",
@@ -42,102 +120,50 @@
       "source": "coingecko_trending",
       "initial_signals": {
         "narrative": 60,
-        "market_cap_rank": 73
+        "market_cap_rank": 85
       },
-      "reason_flagged": "Trending on CoinGecko (rank #73)",
+      "reason_flagged": "Trending on CoinGecko (rank #85)",
       "slug_candidate": "pearl",
-      "scanned_at": "2026-11-23T23:13:22.707931+00:00"
+      "scanned_at": "2026-12-01T00:49:00.889238+00:00"
     },
     {
-      "name": "Pudgy Penguins",
-      "ticker": "PENGU",
+      "name": "Official Trump",
+      "ticker": "TRUMP",
       "category": "Trending (auto-detected)",
       "source": "coingecko_trending",
       "initial_signals": {
         "narrative": 60,
-        "market_cap_rank": 129
+        "market_cap_rank": 147
       },
-      "reason_flagged": "Trending on CoinGecko (rank #129)",
-      "slug_candidate": "pudgy-penguins",
-      "scanned_at": "2026-11-23T23:13:22.707938+00:00"
+      "reason_flagged": "Trending on CoinGecko (rank #147)",
+      "slug_candidate": "official-trump",
+      "scanned_at": "2026-12-01T00:49:00.889243+00:00"
     },
     {
-      "name": "Monad",
-      "ticker": "MON",
-      "category": "Trending (auto-detected)",
-      "source": "coingecko_trending",
-      "initial_signals": {
-        "narrative": 60,
-        "market_cap_rank": 191
-      },
-      "reason_flagged": "Trending on CoinGecko (rank #191)",
-      "slug_candidate": "monad",
-      "scanned_at": "2026-11-23T23:13:22.707946+00:00"
-    },
-    {
-      "name": "Aerodrome Finance",
-      "ticker": "AERO",
+      "name": "Pons",
+      "ticker": "PONS",
       "category": "Trending (auto-detected)",
       "source": "coingecko_trending",
       "initial_signals": {
         "narrative": 50,
-        "market_cap_rank": 241
+        "market_cap_rank": 284
       },
-      "reason_flagged": "Trending on CoinGecko (rank #241)",
-      "slug_candidate": "aerodrome-finance",
-      "scanned_at": "2026-11-23T23:13:22.707962+00:00"
+      "reason_flagged": "Trending on CoinGecko (rank #284)",
+      "slug_candidate": "pons",
+      "scanned_at": "2026-12-01T00:49:00.889248+00:00"
     },
     {
-      "name": "Zcash",
-      "ticker": "ZEC",
+      "name": "Monero",
+      "ticker": "XMR",
       "category": "Trending (auto-detected)",
       "source": "coingecko_trending",
       "initial_signals": {
         "narrative": 75,
-        "market_cap_rank": 11
+        "market_cap_rank": 14
       },
-      "reason_flagged": "Trending on CoinGecko (rank #11)",
-      "slug_candidate": "zcash",
-      "scanned_at": "2026-11-23T23:13:22.707970+00:00"
-    },
-    {
-      "name": "Backpack",
-      "ticker": "BP",
-      "category": "Trending (auto-detected)",
-      "source": "coingecko_trending",
-      "initial_signals": {
-        "narrative": 60,
-        "market_cap_rank": 144
-      },
-      "reason_flagged": "Trending on CoinGecko (rank #144)",
-      "slug_candidate": "backpack",
-      "scanned_at": "2026-11-23T23:13:22.707975+00:00"
-    },
-    {
-      "name": "Aero",
-      "ticker": "AERO",
-      "category": "Trending (auto-detected)",
-      "source": "coingecko_trending",
-      "initial_signals": {
-        "narrative": 60,
-        "market_cap_rank": 119
-      },
-      "reason_flagged": "Trending on CoinGecko (rank #119)",
-      "slug_candidate": "aero",
-      "scanned_at": "2026-11-23T23:13:22.707981+00:00"
-    },
-    {
-      "name": "Venice Token",
-      "ticker": "VVV",
-      "category": "Trending (auto-detected)",
-      "source": "coingecko_trending",
-      "initial_signals": {
-        "narrative": 60,
-        "market_cap_rank": 60
-      },
-      "reason_flagged": "Trending on CoinGecko (rank #60)",
-      "slug_candidate": "venice-token",
-      "scanned_at": "2026-11-23T23:13:22.707989+00:00"
+      "reason_flagged": "Trending on CoinGecko (rank #14)",
+      "slug_candidate": "monero",
+      "scanned_at": "2026-12-01T00:49:00.889257+00:00"
     },
     {
       "name": "Binance CEX",
@@ -145,13 +171,13 @@
       "category": "CEX",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 110186081900.65176,
-        "change_7d_pct": -2.6618679566639827,
+        "tvl_usd": 107716062302.02737,
+        "change_7d_pct": -2.241680215883761,
         "defi_category": "CEX"
       },
-      "reason_flagged": "DeFiLlama: TVL $110.19B",
+      "reason_flagged": "DeFiLlama: TVL $107.72B",
       "slug_candidate": "binance-cex",
-      "scanned_at": "2026-11-23T23:13:22.980847+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289441+00:00"
     },
     {
       "name": "OKX",
@@ -159,27 +185,13 @@
       "category": "CEX",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 26668355761.009193,
-        "change_7d_pct": -3.9955931786282974,
+        "tvl_usd": 26357599300.567196,
+        "change_7d_pct": -1.1652629176949176,
         "defi_category": "CEX"
       },
-      "reason_flagged": "DeFiLlama: TVL $26.67B",
+      "reason_flagged": "DeFiLlama: TVL $26.36B",
       "slug_candidate": "okx",
-      "scanned_at": "2026-11-23T23:13:22.980880+00:00"
-    },
-    {
-      "name": "LayerZero V2",
-      "ticker": "ZRO",
-      "category": "Bridge",
-      "source": "defillama_protocols",
-      "initial_signals": {
-        "tvl_usd": 17288689859.106686,
-        "change_7d_pct": 0.5379456553324928,
-        "defi_category": "Bridge"
-      },
-      "reason_flagged": "DeFiLlama: TVL $17.29B",
-      "slug_candidate": "layerzero-v2",
-      "scanned_at": "2026-11-23T23:13:22.980889+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289492+00:00"
     },
     {
       "name": "Lido",
@@ -187,13 +199,13 @@
       "category": "Liquid Staking",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 16810407855.253563,
-        "change_7d_pct": -5.200509326704733,
+        "tvl_usd": 16064497857.336645,
+        "change_7d_pct": -4.245841494472614,
         "defi_category": "Liquid Staking"
       },
-      "reason_flagged": "DeFiLlama: TVL $16.81B",
+      "reason_flagged": "DeFiLlama: TVL $16.06B",
       "slug_candidate": "lido",
-      "scanned_at": "2026-11-23T23:13:22.980895+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289501+00:00"
     },
     {
       "name": "Aave V3",
@@ -201,13 +213,13 @@
       "category": "Lending",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 15339478446.82651,
-        "change_7d_pct": 9.295880438317482,
+        "tvl_usd": 15358469399.76466,
+        "change_7d_pct": 0.34997603441537706,
         "defi_category": "Lending"
       },
-      "reason_flagged": "DeFiLlama: TVL $15.34B",
+      "reason_flagged": "DeFiLlama: TVL $15.36B",
       "slug_candidate": "aave-v3",
-      "scanned_at": "2026-11-23T23:13:22.980904+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289508+00:00"
     },
     {
       "name": "Bybit",
@@ -215,13 +227,13 @@
       "category": "CEX",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 13346910891.664223,
-        "change_7d_pct": -1.3486344722860366,
+        "tvl_usd": 13321473173.556469,
+        "change_7d_pct": -0.1654392256528041,
         "defi_category": "CEX"
       },
-      "reason_flagged": "DeFiLlama: TVL $13.35B",
+      "reason_flagged": "DeFiLlama: TVL $13.32B",
       "slug_candidate": "bybit",
-      "scanned_at": "2026-11-23T23:13:22.980909+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289514+00:00"
     },
     {
       "name": "Bitfinex",
@@ -229,13 +241,13 @@
       "category": "CEX",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 11790556926.940971,
-        "change_7d_pct": -2.877210811810059,
+        "tvl_usd": 11341768216.103828,
+        "change_7d_pct": -3.6296663091505366,
         "defi_category": "CEX"
       },
-      "reason_flagged": "DeFiLlama: TVL $11.79B",
+      "reason_flagged": "DeFiLlama: TVL $11.34B",
       "slug_candidate": "bitfinex",
-      "scanned_at": "2026-11-23T23:13:22.980913+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289519+00:00"
     },
     {
       "name": "Robinhood",
@@ -243,13 +255,13 @@
       "category": "CEX",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 10961944013.836264,
-        "change_7d_pct": -5.8779875758577305,
+        "tvl_usd": 10668958084.24453,
+        "change_7d_pct": -2.7098846670593275,
         "defi_category": "CEX"
       },
-      "reason_flagged": "DeFiLlama: TVL $10.96B",
+      "reason_flagged": "DeFiLlama: TVL $10.67B",
       "slug_candidate": "robinhood",
-      "scanned_at": "2026-11-23T23:13:22.980918+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289523+00:00"
     },
     {
       "name": "Morpho Blue",
@@ -257,13 +269,13 @@
       "category": "Lending",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 9449766624.533655,
-        "change_7d_pct": -6.02663707449824,
+        "tvl_usd": 9414071183.216354,
+        "change_7d_pct": -0.30555415619531345,
         "defi_category": "Lending"
       },
-      "reason_flagged": "DeFiLlama: TVL $9.45B",
+      "reason_flagged": "DeFiLlama: TVL $9.41B",
       "slug_candidate": "morpho-blue",
-      "scanned_at": "2026-11-23T23:13:22.980923+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289529+00:00"
     },
     {
       "name": "WBTC",
@@ -271,27 +283,27 @@
       "category": "Bridge",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 7164008697.109812,
-        "change_7d_pct": -5.587703665154152,
+        "tvl_usd": 7020809082.542676,
+        "change_7d_pct": -1.903251817695491,
         "defi_category": "Bridge"
       },
-      "reason_flagged": "DeFiLlama: TVL $7.16B",
+      "reason_flagged": "DeFiLlama: TVL $7.02B",
       "slug_candidate": "wbtc",
-      "scanned_at": "2026-11-23T23:13:22.980930+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289535+00:00"
     },
     {
-      "name": "Binance staked ETH",
-      "ticker": "-",
-      "category": "Liquid Staking",
+      "name": "LayerZero V2",
+      "ticker": "ZRO",
+      "category": "Bridge",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 6670068129.243723,
-        "change_7d_pct": -5.297181726266629,
-        "defi_category": "Liquid Staking"
+        "tvl_usd": 6883911366.225368,
+        "change_7d_pct": 0.0,
+        "defi_category": "Bridge"
       },
-      "reason_flagged": "DeFiLlama: TVL $6.67B",
-      "slug_candidate": "binance-staked-eth",
-      "scanned_at": "2026-11-23T23:13:22.980935+00:00"
+      "reason_flagged": "DeFiLlama: TVL $6.88B",
+      "slug_candidate": "layerzero-v2",
+      "scanned_at": "2026-12-01T00:49:01.289540+00:00"
     },
     {
       "name": "Coinbase Bridge",
@@ -299,13 +311,27 @@
       "category": "Bridge",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 6505026071.348211,
-        "change_7d_pct": -7.415918590004438,
+        "tvl_usd": 6569939789.326191,
+        "change_7d_pct": 1.1396959294638123,
         "defi_category": "Bridge"
       },
-      "reason_flagged": "DeFiLlama: TVL $6.51B",
+      "reason_flagged": "DeFiLlama: TVL $6.57B",
       "slug_candidate": "coinbase-bridge",
-      "scanned_at": "2026-11-23T23:13:22.980940+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289546+00:00"
+    },
+    {
+      "name": "Binance staked ETH",
+      "ticker": "-",
+      "category": "Liquid Staking",
+      "source": "defillama_protocols",
+      "initial_signals": {
+        "tvl_usd": 6476640833.797452,
+        "change_7d_pct": -2.899929831274477,
+        "defi_category": "Liquid Staking"
+      },
+      "reason_flagged": "DeFiLlama: TVL $6.48B",
+      "slug_candidate": "binance-staked-eth",
+      "scanned_at": "2026-12-01T00:49:01.289551+00:00"
     },
     {
       "name": "Hyperliquid Bridge",
@@ -313,13 +339,13 @@
       "category": "Bridge",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 5680956578.886819,
-        "change_7d_pct": -0.030910681926613393,
+        "tvl_usd": 5650405479.883746,
+        "change_7d_pct": -0.4905565390543387,
         "defi_category": "Bridge"
       },
-      "reason_flagged": "DeFiLlama: TVL $5.68B",
+      "reason_flagged": "DeFiLlama: TVL $5.65B",
       "slug_candidate": "hyperliquid-bridge",
-      "scanned_at": "2026-11-23T23:13:22.980946+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289556+00:00"
     },
     {
       "name": "Bitget",
@@ -327,13 +353,13 @@
       "category": "CEX",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 5283025171.633864,
-        "change_7d_pct": 0.7984832419135586,
+        "tvl_usd": 5541454206.345185,
+        "change_7d_pct": 4.89168660597916,
         "defi_category": "CEX"
       },
-      "reason_flagged": "DeFiLlama: TVL $5.28B",
+      "reason_flagged": "DeFiLlama: TVL $5.54B",
       "slug_candidate": "bitget",
-      "scanned_at": "2026-11-23T23:13:22.980951+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289560+00:00"
     },
     {
       "name": "Gate",
@@ -341,13 +367,13 @@
       "category": "CEX",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 5184590975.377982,
-        "change_7d_pct": -0.8928190969389647,
+        "tvl_usd": 5269466399.569103,
+        "change_7d_pct": 1.63146758892168,
         "defi_category": "CEX"
       },
-      "reason_flagged": "DeFiLlama: TVL $5.18B",
+      "reason_flagged": "DeFiLlama: TVL $5.27B",
       "slug_candidate": "gate",
-      "scanned_at": "2026-11-23T23:13:22.980955+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289564+00:00"
     },
     {
       "name": "Ethena USDe",
@@ -355,13 +381,13 @@
       "category": "Basis Trading",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 4891085236.351723,
-        "change_7d_pct": 0.3616431863856491,
+        "tvl_usd": 4879732618.49606,
+        "change_7d_pct": -0.23210836260400924,
         "defi_category": "Basis Trading"
       },
-      "reason_flagged": "DeFiLlama: TVL $4.89B",
+      "reason_flagged": "DeFiLlama: TVL $4.88B",
       "slug_candidate": "ethena-usde",
-      "scanned_at": "2026-11-23T23:13:22.980960+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289572+00:00"
     },
     {
       "name": "Binance Bitcoin",
@@ -369,13 +395,13 @@
       "category": "Bridge",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 4176560488.3754253,
-        "change_7d_pct": -5.71081257987035,
+        "tvl_usd": 4070809381.418625,
+        "change_7d_pct": -2.65710370983804,
         "defi_category": "Bridge"
       },
-      "reason_flagged": "DeFiLlama: TVL $4.18B",
+      "reason_flagged": "DeFiLlama: TVL $4.07B",
       "slug_candidate": "binance-bitcoin",
-      "scanned_at": "2026-11-23T23:13:22.980968+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289579+00:00"
     },
     {
       "name": "Gemini",
@@ -383,13 +409,13 @@
       "category": "CEX",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 3990260791.094929,
-        "change_7d_pct": -5.747571049032615,
+        "tvl_usd": 3794033892.7044325,
+        "change_7d_pct": -4.7424951851496076,
         "defi_category": "CEX"
       },
-      "reason_flagged": "DeFiLlama: TVL $3.99B",
+      "reason_flagged": "DeFiLlama: TVL $3.79B",
       "slug_candidate": "gemini",
-      "scanned_at": "2026-11-23T23:13:22.980972+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289583+00:00"
     },
     {
       "name": "USDT0",
@@ -397,13 +423,13 @@
       "category": "Bridge",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 3756354735.135473,
-        "change_7d_pct": 2.3846201086514753,
+        "tvl_usd": 3574454050.48752,
+        "change_7d_pct": -4.804079096298253,
         "defi_category": "Bridge"
       },
-      "reason_flagged": "DeFiLlama: TVL $3.76B",
+      "reason_flagged": "DeFiLlama: TVL $3.57B",
       "slug_candidate": "usdt0",
-      "scanned_at": "2026-11-23T23:13:22.980976+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289587+00:00"
     },
     {
       "name": "Bitstamp",
@@ -411,41 +437,13 @@
       "category": "CEX",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 3590886733.769541,
-        "change_7d_pct": -6.153022359693409,
+        "tvl_usd": 3422386190.499398,
+        "change_7d_pct": -4.524293604842285,
         "defi_category": "CEX"
       },
-      "reason_flagged": "DeFiLlama: TVL $3.59B",
+      "reason_flagged": "DeFiLlama: TVL $3.42B",
       "slug_candidate": "bitstamp",
-      "scanned_at": "2026-11-23T23:13:22.980980+00:00"
-    },
-    {
-      "name": "MEXC",
-      "ticker": "MX",
-      "category": "CEX",
-      "source": "defillama_protocols",
-      "initial_signals": {
-        "tvl_usd": 3382937070.0807953,
-        "change_7d_pct": -9.889571766708059,
-        "defi_category": "CEX"
-      },
-      "reason_flagged": "DeFiLlama: TVL $3.38B",
-      "slug_candidate": "mexc",
-      "scanned_at": "2026-11-23T23:13:22.980984+00:00"
-    },
-    {
-      "name": "HTX",
-      "ticker": "-",
-      "category": "CEX",
-      "source": "defillama_protocols",
-      "initial_signals": {
-        "tvl_usd": 3328043370.496909,
-        "change_7d_pct": -0.1266434616622405,
-        "defi_category": "CEX"
-      },
-      "reason_flagged": "DeFiLlama: TVL $3.33B",
-      "slug_candidate": "htx",
-      "scanned_at": "2026-11-23T23:13:22.980987+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289591+00:00"
     },
     {
       "name": "ether.fi Stake",
@@ -453,69 +451,41 @@
       "category": "Liquid Staking",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 3310039105.72309,
-        "change_7d_pct": -4.165070095962491,
+        "tvl_usd": 3212672752.7085934,
+        "change_7d_pct": -2.941546909405062,
         "defi_category": "Liquid Staking"
       },
-      "reason_flagged": "DeFiLlama: TVL $3.31B",
+      "reason_flagged": "DeFiLlama: TVL $3.21B",
       "slug_candidate": "ether-fi-stake",
-      "scanned_at": "2026-11-23T23:13:22.980992+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289595+00:00"
     },
     {
-      "name": "JustLend sTRX",
-      "ticker": "JST",
-      "category": "Liquid Staking",
-      "source": "defillama_protocols",
-      "initial_signals": {
-        "tvl_usd": 3055746631.4474006,
-        "change_7d_pct": 1.319162873506727,
-        "defi_category": "Liquid Staking"
-      },
-      "reason_flagged": "DeFiLlama: TVL $3.06B",
-      "slug_candidate": "justlend-strx",
-      "scanned_at": "2026-11-23T23:13:22.980998+00:00"
-    },
-    {
-      "name": "JustLend V1",
-      "ticker": "JST",
-      "category": "Lending",
-      "source": "defillama_protocols",
-      "initial_signals": {
-        "tvl_usd": 2976097438.3183646,
-        "change_7d_pct": -0.4726673406674138,
-        "defi_category": "Lending"
-      },
-      "reason_flagged": "DeFiLlama: TVL $2.98B",
-      "slug_candidate": "justlend-v1",
-      "scanned_at": "2026-11-23T23:13:22.981005+00:00"
-    },
-    {
-      "name": "Deribit",
+      "name": "HTX",
       "ticker": "-",
       "category": "CEX",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 2877656944.454715,
-        "change_7d_pct": -6.699914333889552,
+        "tvl_usd": 3179260934.9584327,
+        "change_7d_pct": -4.269228278758746,
         "defi_category": "CEX"
       },
-      "reason_flagged": "DeFiLlama: TVL $2.88B",
-      "slug_candidate": "deribit",
-      "scanned_at": "2026-11-23T23:13:22.981009+00:00"
+      "reason_flagged": "DeFiLlama: TVL $3.18B",
+      "slug_candidate": "htx",
+      "scanned_at": "2026-12-01T00:49:01.289599+00:00"
     },
     {
-      "name": "Arbitrum Bridge",
-      "ticker": "ARB",
-      "category": "Canonical Bridge",
+      "name": "MEXC",
+      "ticker": "MX",
+      "category": "CEX",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 2815077535.327523,
-        "change_7d_pct": -3.5271626483275185,
-        "defi_category": "Canonical Bridge"
+        "tvl_usd": 3166428858.9285183,
+        "change_7d_pct": -6.331087314307666,
+        "defi_category": "CEX"
       },
-      "reason_flagged": "DeFiLlama: TVL $2.82B",
-      "slug_candidate": "arbitrum-bridge",
-      "scanned_at": "2026-11-23T23:13:22.981013+00:00"
+      "reason_flagged": "DeFiLlama: TVL $3.17B",
+      "slug_candidate": "mexc",
+      "scanned_at": "2026-12-01T00:49:01.289603+00:00"
     },
     {
       "name": "Sky Lending",
@@ -523,13 +493,55 @@
       "category": "CDP",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 2792163699.029279,
-        "change_7d_pct": -25.7780797875932,
+        "tvl_usd": 3162369841.138739,
+        "change_7d_pct": 14.152041655958826,
         "defi_category": "CDP"
       },
-      "reason_flagged": "DeFiLlama: TVL $2.79B",
+      "reason_flagged": "DeFiLlama: TVL $3.16B, 7d growth 14.2%",
       "slug_candidate": "sky-lending",
-      "scanned_at": "2026-11-23T23:13:22.981019+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289608+00:00"
+    },
+    {
+      "name": "JustLend sTRX",
+      "ticker": "JST",
+      "category": "Liquid Staking",
+      "source": "defillama_protocols",
+      "initial_signals": {
+        "tvl_usd": 2898040469.1289563,
+        "change_7d_pct": -5.160969849249071,
+        "defi_category": "Liquid Staking"
+      },
+      "reason_flagged": "DeFiLlama: TVL $2.90B",
+      "slug_candidate": "justlend-strx",
+      "scanned_at": "2026-12-01T00:49:01.289614+00:00"
+    },
+    {
+      "name": "JustLend V1",
+      "ticker": "JST",
+      "category": "Lending",
+      "source": "defillama_protocols",
+      "initial_signals": {
+        "tvl_usd": 2849193690.708548,
+        "change_7d_pct": -4.338611545669153,
+        "defi_category": "Lending"
+      },
+      "reason_flagged": "DeFiLlama: TVL $2.85B",
+      "slug_candidate": "justlend-v1",
+      "scanned_at": "2026-12-01T00:49:01.289618+00:00"
+    },
+    {
+      "name": "Deribit",
+      "ticker": "-",
+      "category": "CEX",
+      "source": "defillama_protocols",
+      "initial_signals": {
+        "tvl_usd": 2801955472.303741,
+        "change_7d_pct": -2.328973622036017,
+        "defi_category": "CEX"
+      },
+      "reason_flagged": "DeFiLlama: TVL $2.80B",
+      "slug_candidate": "deribit",
+      "scanned_at": "2026-12-01T00:49:01.289622+00:00"
     },
     {
       "name": "Sentora Curator",
@@ -537,13 +549,27 @@
       "category": "Risk Curators",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 2665091770.2724485,
-        "change_7d_pct": -0.6894382932618726,
+        "tvl_usd": 2737623118.346392,
+        "change_7d_pct": 3.071126014122896,
         "defi_category": "Risk Curators"
       },
-      "reason_flagged": "DeFiLlama: TVL $2.67B",
+      "reason_flagged": "DeFiLlama: TVL $2.74B",
       "slug_candidate": "sentora-curator",
-      "scanned_at": "2026-11-23T23:13:22.981023+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289626+00:00"
+    },
+    {
+      "name": "Arbitrum Bridge",
+      "ticker": "ARB",
+      "category": "Canonical Bridge",
+      "source": "defillama_protocols",
+      "initial_signals": {
+        "tvl_usd": 2679266261.7858343,
+        "change_7d_pct": -4.686484708315234,
+        "defi_category": "Canonical Bridge"
+      },
+      "reason_flagged": "DeFiLlama: TVL $2.68B",
+      "slug_candidate": "arbitrum-bridge",
+      "scanned_at": "2026-12-01T00:49:01.289630+00:00"
     },
     {
       "name": "Base Bridge",
@@ -551,13 +577,13 @@
       "category": "Canonical Bridge",
       "source": "defillama_protocols",
       "initial_signals": {
-        "tvl_usd": 2658387851.5262213,
-        "change_7d_pct": -1.6039694192270275,
+        "tvl_usd": 2660811958.174276,
+        "change_7d_pct": 0.42136855121795236,
         "defi_category": "Canonical Bridge"
       },
       "reason_flagged": "DeFiLlama: TVL $2.66B",
       "slug_candidate": "base-bridge",
-      "scanned_at": "2026-11-23T23:13:22.981028+00:00"
+      "scanned_at": "2026-12-01T00:49:01.289638+00:00"
     }
   ]
 }
