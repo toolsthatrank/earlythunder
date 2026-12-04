@@ -149,7 +149,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 1556.72,
     "market_cap_usd": 190366977174,
@@ -427,7 +427,7 @@
         "type": "filing"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 51131,
     "market_cap_usd": 1028957492759,
@@ -653,7 +653,7 @@
         "type": "official"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 62.5,
     "market_cap_usd": 14858508957,
@@ -920,7 +920,7 @@
         "type": "research"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 64.3,
     "market_cap_usd": 38134103657,
@@ -1097,7 +1097,7 @@
         "type": "primary"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 87.1,
     "market_cap_usd": 1345206988,
@@ -1581,7 +1581,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 4.15,
     "market_cap_usd": 2518659128,
@@ -1837,7 +1837,7 @@
       "aave"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 8.33,
     "market_cap_usd": 6386020117,
@@ -2097,7 +2097,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 1.093,
     "market_cap_usd": 190501867,
@@ -2220,7 +2220,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "celo",
     "current_price_usd": 0.052848,
@@ -2429,7 +2429,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 1.58,
     "market_cap_usd": 1114684485,
@@ -2826,7 +2826,7 @@
         "type": "reference"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.00182369,
     "market_cap_usd": 626585,
@@ -3043,7 +3043,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.221233,
     "market_cap_usd": 734585585,
@@ -3301,7 +3301,7 @@
         "type": "official"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.352936,
     "market_cap_usd": 73302462,
@@ -3475,7 +3475,7 @@
         "type": "official"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 1716.09,
     "market_cap_usd": 355325126,
@@ -3680,7 +3680,7 @@
         "type": "official"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.18233,
     "market_cap_usd": 137593348,
@@ -4078,7 +4078,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 1.63,
     "market_cap_usd": 86400000,
@@ -4350,7 +4350,7 @@
       "aerodrome"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 1.23,
     "market_cap_usd": 333545098,
@@ -4456,7 +4456,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.127859,
     "market_cap_usd": 12647416,
@@ -4636,7 +4636,7 @@
         "type": "official"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.792542,
     "market_cap_usd": 7923439,
@@ -4709,7 +4709,7 @@
       "akash-network",
       "eigenlayer"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -5109,7 +5109,7 @@
       "ethereum"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.095571,
     "market_cap_usd": 1289285542,
@@ -5176,7 +5176,7 @@
       "arweave"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.471601,
     "market_cap_usd": 155147316,
@@ -5393,7 +5393,7 @@
       "ethereum"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.617459,
     "market_cap_usd": 2568647905,
@@ -5688,7 +5688,7 @@
       "morpho"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.419225,
     "market_cap_usd": 418657352,
@@ -5920,7 +5920,7 @@
         "type": "official"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.823379,
     "market_cap_usd": 2391345338,
@@ -6078,7 +6078,7 @@
       "eth"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.119524,
     "market_cap_usd": 836229955,
@@ -6145,7 +6145,7 @@
       "fetch-ai"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 2.08,
     "market_cap_usd": 136414390,
@@ -6340,7 +6340,7 @@
       "altos-labs",
       "loyal"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -6607,7 +6607,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.04682267,
     "market_cap_usd": 1089383685,
@@ -6860,7 +6860,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "grass-network",
     "related_slugs": [],
@@ -6926,7 +6926,7 @@
       "sky"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.146002,
     "market_cap_usd": 232518585,
@@ -6994,7 +6994,7 @@
       "dot"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 5.98,
     "market_cap_usd": 2675399849,
@@ -7061,7 +7061,7 @@
       "eth"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.070009,
     "market_cap_usd": 160381805,
@@ -7128,7 +7128,7 @@
       "arbitrum"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.074319,
     "market_cap_usd": 59335952,
@@ -7259,7 +7259,7 @@
       "geodnet",
       "dimo"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -7281,7 +7281,7 @@
         "type": "data"
       }
     ],
-    "current_price_usd": 0.00006411,
+    "current_price_usd": 6.411e-05,
     "market_cap_usd": 1182615,
     "volume_24h_usd": 632838,
     "citation_types": {
@@ -7540,7 +7540,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "megaeth",
     "current_price_usd": 0.03734322,
@@ -7612,7 +7612,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.214292,
     "market_cap_usd": 176336680,
@@ -7690,7 +7690,7 @@
       "sol"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 498.17,
     "market_cap_usd": 65525223871,
@@ -7759,7 +7759,7 @@
       "maple-finance",
       "babylon"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -7887,7 +7887,7 @@
       "jupiter"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 6.18,
     "market_cap_usd": 617886740,
@@ -7954,7 +7954,7 @@
       "akash"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.115393,
     "market_cap_usd": 266723830,
@@ -8014,7 +8014,7 @@
       "aave"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.128505,
     "market_cap_usd": 74660111,
@@ -8082,7 +8082,7 @@
       "hype"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.063006,
     "market_cap_usd": 3065679,
@@ -8150,7 +8150,7 @@
       "morpho"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.0129572,
     "market_cap_usd": 45443614,
@@ -8218,7 +8218,7 @@
       "bittensor",
       "render-network"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -8345,7 +8345,7 @@
       "bittensor",
       "akash-network"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -8517,7 +8517,7 @@
       "sui"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.287612,
     "market_cap_usd": 286533919,
@@ -8576,7 +8576,7 @@
       "the-graph"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 3.07,
     "market_cap_usd": 129669732,
@@ -8795,7 +8795,7 @@
       "ethereum"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.366563,
     "market_cap_usd": 326460218,
@@ -8854,7 +8854,7 @@
       "atom"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.801895,
     "market_cap_usd": 50948977735,
@@ -8913,7 +8913,7 @@
       "rune"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.221421,
     "market_cap_usd": 418061232,
@@ -8972,7 +8972,7 @@
       "arbitrum"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.0146127,
     "market_cap_usd": 159895207,
@@ -9218,7 +9218,7 @@
       "render-network",
       "bittensor"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -9443,7 +9443,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "gensyn",
     "related_slugs": [],
@@ -9520,7 +9520,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "hairdao",
     "related_slugs": [],
@@ -9594,7 +9594,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "near-protocol-ai-pivot",
     "related_slugs": [],
@@ -9683,7 +9683,7 @@
         "type": "github"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "near-protocol",
     "related_slugs": [],
@@ -9857,7 +9857,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "espresso-systems",
     "related_slugs": [],
@@ -10023,7 +10023,7 @@
       "hivemapper",
       "geodnet"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -10147,7 +10147,7 @@
         "type": "research"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "huma-finance",
     "current_price_usd": 0.00551171,
@@ -10219,7 +10219,7 @@
       "injective"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.03269984,
     "market_cap_usd": 220565564,
@@ -10279,7 +10279,7 @@
       "jupiter"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.04310061,
     "market_cap_usd": 339438428,
@@ -10339,7 +10339,7 @@
       "eth"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.586222,
     "market_cap_usd": 1005524744,
@@ -10398,7 +10398,7 @@
       "render"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.12324,
     "market_cap_usd": 123236028,
@@ -10458,7 +10458,7 @@
       "inj"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 1.07,
     "market_cap_usd": 583570629,
@@ -10519,7 +10519,7 @@
       "geodnet",
       "dimo"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -10635,7 +10635,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "united-therapeutics",
     "current_price_usd": 567.86,
@@ -10810,7 +10810,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "unusual-machines",
     "current_price_usd": 12.35,
@@ -10907,7 +10907,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "ouster",
     "current_price_usd": 31.715,
@@ -10992,7 +10992,7 @@
         "type": "research"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "american-superconductor",
     "current_price_usd": 25.37,
@@ -11161,7 +11161,7 @@
         "type": "filing"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "evolv-technology",
     "current_price_usd": 4.78,
@@ -11441,7 +11441,7 @@
         "type": "research"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "haqq-islamic-coin",
     "current_price_usd": 0.00026977,
@@ -11514,7 +11514,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "energy-recovery",
     "current_price_usd": 7.44,
@@ -11651,7 +11651,7 @@
       "banana"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.054761,
     "market_cap_usd": 8599713772,
@@ -11710,7 +11710,7 @@
       "bitcoin"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 1.74,
     "market_cap_usd": 974329632,
@@ -11769,7 +11769,7 @@
       "lido-dao"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 1.15,
     "market_cap_usd": 26606292,
@@ -11837,7 +11837,7 @@
       "ssv-network"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.061307,
     "market_cap_usd": 4694220,
@@ -11914,7 +11914,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "niagen-bioscience",
     "current_price_usd": 2.015,
@@ -12174,7 +12174,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "elizaos-token",
     "related_slugs": [],
@@ -12307,7 +12307,7 @@
       "ethereum"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 17.17,
     "market_cap_usd": 171647071,
@@ -12458,7 +12458,7 @@
         "type": "research"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "bio-protocol",
     "related_slugs": [],
@@ -12577,7 +12577,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "sprott-uranium-trust",
     "related_slugs": [],
@@ -12670,7 +12670,7 @@
         "type": "research"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "worldcoin-world",
     "related_slugs": [],
@@ -12746,7 +12746,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "namada",
     "related_slugs": [],
@@ -12876,7 +12876,7 @@
       "eth"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 2.59,
     "market_cap_usd": 10421396,
@@ -12947,7 +12947,7 @@
       "eigenlayer",
       "ondo-finance"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -13487,7 +13487,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "goldfinch",
     "related_slugs": [],
@@ -13561,7 +13561,7 @@
       "babylon",
       "bittensor"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -13872,7 +13872,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "cow-protocol",
     "related_slugs": [
@@ -14437,7 +14437,7 @@
         "type": "official"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "berachain",
     "current_price_usd": 0.07241,
@@ -14501,7 +14501,7 @@
       "avax"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.136699,
     "market_cap_usd": 5138362315,
@@ -14560,7 +14560,7 @@
       "stellar"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.097332,
     "market_cap_usd": 884418027,
@@ -14619,7 +14619,7 @@
       "yearn-finance"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.963721,
     "market_cap_usd": 89815225,
@@ -14687,7 +14687,7 @@
       "compound"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.756363,
     "market_cap_usd": 18170575,
@@ -14933,7 +14933,7 @@
         "type": "github"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "filecoin",
     "related_slugs": [],
@@ -15021,7 +15021,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "denison-mines",
     "related_slugs": [],
@@ -15113,7 +15113,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "io-net",
     "related_slugs": [],
@@ -15195,7 +15195,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "arkreen",
     "current_price_usd": 0.00012766,
@@ -15268,7 +15268,7 @@
         "type": "filing"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "lanzatech",
     "current_price_usd": 2.59,
@@ -15332,7 +15332,7 @@
       "nexgen-energy",
       "denison-mines"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -15456,7 +15456,7 @@
         "type": "github"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "autonolas",
     "related_slugs": [],
@@ -15523,7 +15523,7 @@
       "aave"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 1482.57,
     "market_cap_usd": 53178724,
@@ -15614,7 +15614,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "redwire",
     "current_price_usd": 6.941,
@@ -15706,7 +15706,7 @@
         "type": "github"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "aleo",
     "related_slugs": [],
@@ -15879,7 +15879,7 @@
         "type": "github"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "mina-protocol",
     "related_slugs": [],
@@ -16183,7 +16183,7 @@
         "type": "research"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "researchhub",
     "related_slugs": [],
@@ -16422,7 +16422,7 @@
         "type": "research"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.00434138,
     "market_cap_usd": 3745980,
@@ -16485,7 +16485,7 @@
       "ray"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.01436549,
     "market_cap_usd": 13989008,
@@ -16552,7 +16552,7 @@
       "gala-games"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.082931,
     "market_cap_usd": 75034011,
@@ -16611,7 +16611,7 @@
       "curve-dao"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.179592,
     "market_cap_usd": 20723206,
@@ -16678,7 +16678,7 @@
       "aerodrome"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.00266779,
     "market_cap_usd": 1650857,
@@ -16746,7 +16746,7 @@
       "aave"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.00677276,
     "market_cap_usd": 5527809,
@@ -16912,7 +16912,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "cameco",
     "related_slugs": [],
@@ -16995,7 +16995,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "acurast",
     "related_slugs": [],
@@ -17088,7 +17088,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "spacecoin",
     "current_price_usd": 0.00600539,
@@ -17297,7 +17297,7 @@
       "denison-mines",
       "energy-fuels"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -17410,7 +17410,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "silencio",
     "current_price_usd": 0.00039629,
@@ -17561,7 +17561,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "mp-materials",
     "current_price_usd": 39.14,
@@ -17655,7 +17655,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "twist-bioscience",
     "current_price_usd": 110.76,
@@ -17884,9 +17884,9 @@
       "dogecoin"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
-    "current_price_usd": 0.00000319,
+    "current_price_usd": 3.19e-06,
     "market_cap_usd": 1342994991,
     "volume_24h_usd": 472184437,
     "citation_types": [],
@@ -17943,7 +17943,7 @@
       "curve-dao"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.050846,
     "market_cap_usd": 71469952,
@@ -18016,7 +18016,7 @@
       "concrete",
       "upshift"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -18731,7 +18731,7 @@
         "type": "research"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "anoma",
     "related_slugs": [],
@@ -18797,9 +18797,9 @@
       "banana"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
-    "current_price_usd": 0.00000336,
+    "current_price_usd": 3.36e-06,
     "market_cap_usd": 1982353997,
     "volume_24h_usd": 65823047,
     "citation_types": [],
@@ -18856,9 +18856,9 @@
       "solana"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
-    "current_price_usd": 0.00000198,
+    "current_price_usd": 1.98e-06,
     "market_cap_usd": 174065038,
     "volume_24h_usd": 23976520,
     "citation_types": [],
@@ -18915,7 +18915,7 @@
       "axie-infinity"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.00363277,
     "market_cap_usd": 10716830,
@@ -18975,7 +18975,7 @@
       "uniswap"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.114921,
     "market_cap_usd": 8025230,
@@ -19137,7 +19137,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "paladin-energy",
     "related_slugs": [],
@@ -19316,11 +19316,11 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "qubic",
     "related_slugs": [],
-    "current_price_usd": 2.58172e-7,
+    "current_price_usd": 2.58172e-07,
     "market_cap_usd": 38105093,
     "volume_24h_usd": 869051,
     "citation_types": {
@@ -19716,7 +19716,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "brainchip",
     "current_price_usd": 0.7845,
@@ -19919,7 +19919,7 @@
       "d-wave-quantum",
       "quera-computing"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -20168,7 +20168,7 @@
         "type": "research"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "virtuals-protocol",
     "related_slugs": [],
@@ -20732,7 +20732,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "perovskite-solar",
     "current_price_usd": 149.885,
@@ -20821,7 +20821,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 8.18,
     "market_cap_usd": 87927565,
@@ -20903,7 +20903,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.254307,
     "market_cap_usd": 6117280,
@@ -21032,7 +21032,7 @@
       "dogecoin"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.135563,
     "market_cap_usd": 135435251,
@@ -21092,7 +21092,7 @@
       "balancer"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.147112,
     "market_cap_usd": 42184951,
@@ -21258,7 +21258,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "marvell-celestial-ai",
     "current_price_usd": 151.215,
@@ -21321,7 +21321,7 @@
       "ionq",
       "quera-computing"
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "citations": [
       {
@@ -21516,11 +21516,11 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "opulous",
     "related_slugs": [],
-    "current_price_usd": 0.00002666,
+    "current_price_usd": 2.666e-05,
     "market_cap_usd": 13329.53,
     "volume_24h_usd": 16.95,
     "citation_types": {
@@ -21973,7 +21973,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "zora-attention-markets",
     "related_slugs": [],
@@ -22129,7 +22129,7 @@
       "immutable-x"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.570731,
     "market_cap_usd": 100219959,
@@ -22291,7 +22291,7 @@
         "type": "filing"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "ginkgo-bioworks",
     "current_price_usd": 7.58,
@@ -22423,9 +22423,9 @@
       "bonk"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
-    "current_price_usd": 0.00001495,
+    "current_price_usd": 1.495e-05,
     "market_cap_usd": 144159630,
     "volume_24h_usd": 12573478,
     "citation_types": [],
@@ -22483,7 +22483,7 @@
       "yearn-finance"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.077372,
     "market_cap_usd": 5311337,
@@ -22702,7 +22702,7 @@
         "type": "news"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "usa-rare-earth",
     "current_price_usd": 7.46,
@@ -22787,7 +22787,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "nuscale-power",
     "related_slugs": [],
@@ -22950,7 +22950,7 @@
         "url": ""
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "valleydao",
     "related_slugs": [],
@@ -23195,7 +23195,7 @@
       "immutable-x"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.00130684,
     "market_cap_usd": 67585829,
@@ -23254,7 +23254,7 @@
       "axie-infinity"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.03150201,
     "market_cap_usd": 92563670,
@@ -23485,7 +23485,7 @@
       "axie-infinity"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.051864,
     "market_cap_usd": 101569746,
@@ -23775,7 +23775,7 @@
         "type": "filing"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "ess-inc",
     "related_slugs": [],
@@ -23993,7 +23993,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.02086713,
     "market_cap_usd": 128180633,
@@ -24203,7 +24203,7 @@
       "aave"
     ],
     "citations": [],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.00388658,
     "market_cap_usd": 686255,
@@ -24628,7 +24628,7 @@
         "type": "research"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "slug": "story-protocol",
     "related_slugs": [],
@@ -25402,7 +25402,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 0.01675351,
     "market_cap_usd": 8737508,
@@ -25540,7 +25540,7 @@
         "type": "data"
       }
     ],
-    "current_price_usd": 0.00004004,
+    "current_price_usd": 4.004e-05,
     "market_cap_usd": 221597122,
     "volume_24h_usd": 12300504,
     "citation_types": {
@@ -25742,7 +25742,7 @@
         "type": "data"
       }
     ],
-    "updated_at": "2026-12-03T00:00:00Z",
+    "updated_at": "2026-12-04T00:00:00Z",
     "is_graveyard": false,
     "current_price_usd": 2.4,
     "market_cap_usd": 601056569,
